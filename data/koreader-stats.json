@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:09:37.946039",
+  "updated_at": "2026-12-05T05:20:38.528369",
   "yearly_stats": [
     {
       "date": "2026-07-23",
@@ -2065,23 +2065,6 @@
       "pages": 16,
       "duration_seconds": 1594,
       "duration_hours": 0.44
-    },
-    {
-      "date": "2025-12-04",
-      "total_pages": 16,
-      "total_duration_seconds": 1237,
-      "books": [
-        {
-          "title": "Middlemarch",
-          "pages": 16,
-          "duration_seconds": 1237,
-          "duration_hours": 0.34
-        }
-      ],
-      "total_duration_hours": 0.34,
-      "pages": 16,
-      "duration_seconds": 1237,
-      "duration_hours": 0.34
     }
   ]
 }
