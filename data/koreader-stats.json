@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:43:54.029619",
+  "updated_at": "2026-12-16T10:38:55.946727",
   "yearly_stats": [
     {
       "date": "2026-07-23",
@@ -1834,20 +1834,20 @@
     },
     {
       "date": "2025-12-16",
-      "total_pages": 113,
-      "total_duration_seconds": 7988,
+      "total_pages": 14,
+      "total_duration_seconds": 1140,
       "books": [
         {
           "title": "Project Hail Mary",
-          "pages": 113,
-          "duration_seconds": 7988,
-          "duration_hours": 2.22
+          "pages": 14,
+          "duration_seconds": 1140,
+          "duration_hours": 0.32
         }
       ],
-      "total_duration_hours": 2.22,
-      "pages": 113,
-      "duration_seconds": 7988,
-      "duration_hours": 2.22
+      "total_duration_hours": 0.32,
+      "pages": 14,
+      "duration_seconds": 1140,
+      "duration_hours": 0.32
     }
   ]
 }
