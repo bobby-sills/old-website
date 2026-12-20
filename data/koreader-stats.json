@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:13:17.588017",
+  "updated_at": "2026-12-20T02:55:59.423365",
   "yearly_stats": [
     {
       "date": "2026-07-23",
@@ -1760,43 +1760,20 @@
     },
     {
       "date": "2025-12-20",
-      "total_pages": 34,
-      "total_duration_seconds": 4010,
+      "total_pages": 26,
+      "total_duration_seconds": 3477,
       "books": [
         {
           "title": "Middlemarch",
-          "pages": 34,
-          "duration_seconds": 4010,
-          "duration_hours": 1.11
+          "pages": 26,
+          "duration_seconds": 3477,
+          "duration_hours": 0.97
         }
       ],
-      "total_duration_hours": 1.11,
-      "pages": 34,
-      "duration_seconds": 4010,
-      "duration_hours": 1.11
-    },
-    {
-      "date": "2025-12-19",
-      "total_pages": 79,
-      "total_duration_seconds": 5346,
-      "books": [
-        {
-          "title": "Middlemarch",
-          "pages": 43,
-          "duration_seconds": 3422,
-          "duration_hours": 0.95
-        },
-        {
-          "title": "Project Hail Mary",
-          "pages": 36,
-          "duration_seconds": 1924,
-          "duration_hours": 0.53
-        }
-      ],
-      "total_duration_hours": 1.49,
-      "pages": 79,
-      "duration_seconds": 5346,
-      "duration_hours": 1.49
+      "total_duration_hours": 0.97,
+      "pages": 26,
+      "duration_seconds": 3477,
+      "duration_hours": 0.97
     }
   ]
 }
