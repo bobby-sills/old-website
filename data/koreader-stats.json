@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:55:59.423365",
+  "updated_at": "2026-12-21T03:15:32.652398",
   "yearly_stats": [
     {
       "date": "2026-07-23",
@@ -1743,37 +1743,20 @@
     },
     {
       "date": "2025-12-21",
-      "total_pages": 69,
-      "total_duration_seconds": 5782,
+      "total_pages": 62,
+      "total_duration_seconds": 5316,
       "books": [
         {
           "title": "Middlemarch",
-          "pages": 69,
-          "duration_seconds": 5782,
-          "duration_hours": 1.61
+          "pages": 62,
+          "duration_seconds": 5316,
+          "duration_hours": 1.48
         }
       ],
-      "total_duration_hours": 1.61,
-      "pages": 69,
-      "duration_seconds": 5782,
-      "duration_hours": 1.61
-    },
-    {
-      "date": "2025-12-20",
-      "total_pages": 26,
-      "total_duration_seconds": 3477,
-      "books": [
-        {
-          "title": "Middlemarch",
-          "pages": 26,
-          "duration_seconds": 3477,
-          "duration_hours": 0.97
-        }
-      ],
-      "total_duration_hours": 0.97,
-      "pages": 26,
-      "duration_seconds": 3477,
-      "duration_hours": 0.97
+      "total_duration_hours": 1.48,
+      "pages": 62,
+      "duration_seconds": 5316,
+      "duration_hours": 1.48
     }
   ]
 }
