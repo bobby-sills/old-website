@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:43:53.448304",
+  "updated_at": "2027-01-02T04:10:26.811242",
   "yearly_stats": [
     {
       "date": "2026-07-23",
@@ -1655,23 +1655,6 @@
       "pages": 31,
       "duration_seconds": 1727,
       "duration_hours": 0.48
-    },
-    {
-      "date": "2026-01-01",
-      "total_pages": 30,
-      "total_duration_seconds": 2368,
-      "books": [
-        {
-          "title": "The Wind-Up Bird Chronicle",
-          "pages": 30,
-          "duration_seconds": 2368,
-          "duration_hours": 0.66
-        }
-      ],
-      "total_duration_hours": 0.66,
-      "pages": 30,
-      "duration_seconds": 2368,
-      "duration_hours": 0.66
     }
   ]
 }
